@@ -1,25 +1,20 @@
-# TechStore - Portfolio QA - wiki!
+# Test documentation
 
-This project purpose is to create an E-Commerce Platform for testing and demonstrating some of the knowledge I gained while studying under the Mentorship of @Julio de Lima (Mentoria 2.0).
+## Test Plan
 
-The main challenges were:
-* Use generative AI to generate requirements os an application;
-* Create a test plan for this software;
-* Execute tests and report defects;
-* Create a test automation for functional tests;
+1. Epic and General Test Effort Estimate
 
-## Requirements Implementation
+2. User Stories and Test Effort Estimation
 
-✅ **R01 - Adding a product to the cart**: Users can add products with initial quantity of 1
+3. Test Conditions and Layers
+US Code: US Description
 
-✅ **R02 - Removing a product from the cart**: Trash icon removal with confirmation dialog
+4. Exploratory Test Missions
 
-✅ **R03 - Change product quantity**: +/- buttons for quantity adjustment
+5. Non-Functional Tests
 
-✅ **R04 - Shopping cart display**: Complete cart information with subtotals and total
+6. Test automation
 
-✅ **R05 - Product pagination**: 9 products per page, 2 pages total (18 products)
+7. Mapping Test Data
 
-✅ **R06 - Purchase validation**: Authentication required for purchases >= $500.00
-
-
+8. Known Defects
