@@ -52,7 +52,7 @@ US Code: US Description
 ***
 
 5. Non-Functional Tests
-- 
+- Tests with K6: Performance and load.
 
 ***
 
@@ -67,5 +67,8 @@ US Code: US Description
 ***
 
 8. Known Defects
--
-***
+- Bug in the Shopping cat:
+    - When the user clicks the "Complete Purchase" button and then clicks outside the modal, the item remains in the cart, resulting in a duplicate payment.
+    - evidence: 
+![bug-shopping-cart](https://github.com/user-attachments/assets/a3696798-746a-4a0e-b28c-b6b3642266ec)
+
